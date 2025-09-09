@@ -1,25 +1,27 @@
-import logo from './logo.svg';
-import './App.css';
+import React from "react";
+import Navbar from "./components/Navbar";
+import Hero from "./components/Hero";
+import Work from "./components/Work";
+import Services from "./components/Services";
+import About from "./components/About";
+import Clients from "./components/Clients";
+import Testimonials from "./components/Testimonials";
+import Contact from "./components/Contact";
+import "./index.css";
 
-function App() {
+export default function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div className="min-h-screen bg-white text-zinc-900">
+      <Navbar />
+      <main>
+        <Hero />
+        <Work />
+        <Services />
+        <About />
+        <Clients />
+        <Testimonials />
+        <Contact />
+      </main>
     </div>
   );
 }
-
-export default App;
